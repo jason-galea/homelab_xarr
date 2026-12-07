@@ -97,7 +97,7 @@ services:
       - lidarr
 
   jellyfin:
-    image: jellyfin/jellyfin
+    image: jellyfin/jellyfin:12.4
     container_name: jellyfin
     environment:
       - JELLYFIN_CONFIG_DIR=/etc/jellyfin
